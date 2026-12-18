@@ -39,7 +39,7 @@ Instead of opening with linear algebra or gate matrices, the lab anchors quantum
 - **Find the Key Race:** A side-by-side simulation pitting sequential classical search against quantum-style wave amplification (Grover's algorithm intuition).
 
 > [!NOTE]
-> **Pedagogical Disclaimer:** This application is an **educational intuition builder**, not a fault-tolerant quantum simulator. It models collapse sampling and amplitude-amplification scaling curves for visual clarity.
+> **Pedagogical Disclaimer:** This application is an **educational intuition builder**, not a fault-tolerant quantum simulator. It models collapse sampling and amplitude-amplification scaling curves for visual clarity. It is only for simulation purposes.
 
 ---
 
